@@ -776,7 +776,7 @@ drivers-y += $(DEVICE_MODULES_REL_DIR)/
 ifeq ($(CONFIG_WLAN_DRV_BUILD_IN),y)
 export CONFIG_MTK_COMBO_WIFI_HIF := axi
 export MTK_COMBO_CHIP := CONNAC
-export WLAN_CHIP_ID := 6785
+export WLAN_CHIP_ID := 6781
 export CONNAC_VER := 1_0
 export WIFI_IP_SET := 2
 export CONFIG_MTK_WIFI_CONNAC1X := y
